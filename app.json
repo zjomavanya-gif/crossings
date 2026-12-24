@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "Crossings",
+    "slug": "crossings",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "sk.godhm.crossings",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Обмен данными с телефоном партнёра по Wi-Fi"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "sk.godhm.crossings"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Чтение даты и места съёмки из ваших фото",
+          "isAccessMediaLocationEnabled": true,
+          "granularPermissions": [
+            "photo",
+            "video"
+          ]
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Сканирование QR-кода партнёра",
+          "recordAudioAndroid": false
+        }
+      ]
+    ]
+  }
+}
